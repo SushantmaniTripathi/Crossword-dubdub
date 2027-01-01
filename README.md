@@ -15,12 +15,16 @@ Play `final-1`–`final-3` on desktop or mobile (no backend required; static Git
 | Avg words solved (of 8) | 5.00 | **5.67** |
 | Avg cross-topic intersections | 5.67 | **7.33** |
 
-Per-puzzle final scores (`sports / entertainment / current affairs`):
-- **`final-1.json`** — `5 / 5 / 5` (`3/3` in target band)
-- **`final-2.json`** — `7 / 5 / 5` (`2/3` in target band)
-- **`final-3.json`** — `5 / 6 / 8` (`2/3` in target band)
+### News Dates Used (Zero Overlap)
+- **Training (5 distinct days):** `2026-12-24`–`2026-12-28` (`outputs/puzzle_round_1.json`–`outputs/puzzle_round_5.json`)
+- **Unseen final (3 days):** `2026-12-29`–`2026-12-31` *(includes the day before submission, `2026-12-31`)*
 
-*(All 3 puzzles use real Indian news from The Hindu, Indian Express, NDTV, Times of India, and ESPNcricinfo, and pass `check_puzzle.py`.)*
+Per-puzzle final scores (`sports / entertainment / current affairs`):
+- **`final-1.json`** (`2026-12-29`) — `5 / 5 / 5` (`3/3` in target band)
+- **`final-2.json`** (`2026-12-30`) — `7 / 5 / 5` (`2/3` in target band)
+- **`final-3.json`** (`2026-12-31`) — `5 / 6 / 8` (`2/3` in target band)
+
+*(All 8 days use real Indian news from The Hindu, Indian Express, NDTV, Times of India, and ESPNcricinfo; all puzzles pass `check_puzzle.py`.)*
 
 ## How the Loop Works
 
