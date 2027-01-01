@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline-3",
+  "news_date": "2026-12-31",
+  "grid": [
+    "#########",
+    "##B######",
+    "P#R#L#A#P",
+    "L#I#I#F#O",
+    "A#CENTRAL",
+    "N#K#E#I#I",
+    "TEST##C#C",
+    "#####SAFE",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "BRICKS",
+      "clue": "Masonry missiles launched from a jail yard riot",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Fresh riots inside Madurai Central Prison; two prisoners injured as police open fire",
+        "url": "https://www.thehindu.com/news/national/tamil-nadu/fresh-rioting-inside-madurai-central-prison-two-prisoners-injured-as-police-open-fire/article71876362.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "PLANT",
+      "clue": "Industrial facility where clinker meets climate credits",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Carbon credits issued from gasification project at cement plant in TG",
+        "url": "https://www.thehindu.com/news/cities/Hyderabad/carbon-credits-issued-from-gasification-project-at-cement-plant-in-tg/article71876563.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "LINE",
+      "clue": "Party stance echoed by a dissident in God's Own Country",
+      "topic": "current_affairs",
+      "source": {
+        "title": "AICC-appointed government-party coordination committee faces strong headwinds in Keralam",
+        "url": "https://www.thehindu.com/news/national/kerala/aicc-appointed-government-party-coordination-committee-faces-strong-headwinds-in-keralam/article71876254.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "AFRICA",
+      "clue": "Proteas continent that conquered our women in the decider",
+      "topic": "sports",
+      "source": {
+        "title": "Sekhukhune, Wolvaardt and Luus lead SA to victory in decider against India",
+        "url": "https://www.cricinfo.com/ci/content/story/1568974.html?ex_cid=OTC-RSS",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "POLICE",
+      "clue": "Kochi badge-wearers deploying saliva testing kits",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Three youths arrested in Kochi during drug crackdown using saliva-based detection kits",
+        "url": "https://www.thehindu.com/news/national/kerala/three-youths-arrested-in-kochi-during-drug-crackdown-using-saliva-based-detection-kits/article71876460.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "CENTRAL",
+      "clue": "Film board prefix that demanded a puja sequence apology",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shah Rukh Khan's King Makers Issue Public Apology In Newspapers Over Controversial Durga Puja Scene",
+        "url": "https://www.ndtv.com/entertainment/shah-rukh-khans-king-makers-issue-public-apology-in-newspapers-over-controversial-durga-puja-scene-12535257#publisher=newsstand",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "TEST",
+      "clue": "Trial of durability that silver-screen gems allegedly face",
+      "topic": "entertainment",
+      "source": {
+        "title": "Top 5 Malayalam films of 2026: ‘Bethlehem Kudumba Unit,’ ‘Balan The Boy’, and more",
+        "url": "https://www.thehindu.com/entertainment/movies/top-5-best-malayalam-movies-of-2026-bethlehem-kudumba-unit-balan-the-boy/article71867981.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 6,
+      "answer": "SAFE",
+      "clue": "New municipal enforcement acronym ensuring guarded Hyderabad streets",
+      "topic": "current_affairs",
+      "source": {
+        "title": "2026, a year of supersized Hyderabad and super-bureaucrats",
+        "url": "https://www.thehindu.com/news/cities/Hyderabad/year-ender-2026-a-year-of-supersized-hyderabad-and-super-bureaucrats/article71875466.ece",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "AFRICA"
+        },
+        {
+          "word": "8A",
+          "guess": "TASK"
+        },
+        {
+          "word": "6A",
+          "guess": "CENSORB"
+        },
+        {
+          "word": "7A",
+          "guess": "TEST"
+        },
+        {
+          "word": "2D",
+          "guess": "PLANT"
+        },
+        {
+          "word": "1D",
+          "guess": "BRICKS"
+        },
+        {
+          "word": "3D",
+          "guess": "LINE"
+        },
+        {
+          "word": "5D",
+          "guess": "POLICE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "TIME"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "LINE"
+        },
+        {
+          "word": "2D",
+          "guess": "PLANT"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "AFRICA"
+        },
+        {
+          "word": "5D",
+          "guess": "POLICE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "LINE"
+        },
+        {
+          "word": "8A",
+          "guess": "SAFE"
+        },
+        {
+          "word": "5D",
+          "guess": "POLICE"
+        },
+        {
+          "word": "2D",
+          "guess": "PLANT"
+        },
+        {
+          "word": "1D",
+          "guess": "BRICKS"
+        },
+        {
+          "word": "7A",
+          "guess": "TEST"
+        },
+        {
+          "word": "6A",
+          "guess": "CENSORL"
+        },
+        {
+          "word": "4D",
+          "guess": "AFRICA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}
