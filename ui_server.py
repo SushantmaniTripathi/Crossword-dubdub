@@ -40,14 +40,6 @@ def _collect_payload() -> dict:
                 data["_group"] = "round" if fp.name.startswith("puzzle_round") else "baseline"
                 puzzles.append(data)
 
-    sample_fp = ROOT / "sample_puzzle.json"
-    if sample_fp.exists():
-        sample = _load_json(sample_fp)
-        if sample:
-            sample["_filename"] = "sample_puzzle.json"
-            sample["_group"] = "sample"
-            puzzles.append(sample)
-
     memory = _load_json(OUTPUTS / "agent_memory.json") if (OUTPUTS / "agent_memory.json").exists() else None
 
     order = {"final": 0, "round": 1, "baseline": 2, "sample": 3}
