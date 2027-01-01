@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-25",
+  "grid": [
+    "#########",
+    "##R######",
+    "##A#P####",
+    "MEHMOOD#B",
+    "A#U#O#E#O",
+    "F#L#R#M#X",
+    "I####QAZI",
+    "A#####N#N",
+    "##PROUD#G"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "RAHUL",
+      "clue": "Prominent Congress opposition leader in national headlines",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India news Updates, 25 December 2026: Akhilesh says SP-Congress alliance intact despite Rahul’s ‘traitor’ remark",
+        "url": "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-25-december-2026-christmas-goa-st-population-census-delhi-hc-collegium-iran-hormuz-tankers-siang-dam-11020434/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "POOR",
+      "clue": "Extremely substandard AQI level during Delhi winter",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Delhi sees dense fog on Christmas, AQI in ‘very poor’ category; 44 trains delayed",
+        "url": "https://indianexpress.com/article/india/delhi-christmas-yellow-fog-alert-44-trains-delayed-amritsar-flights-cancelled-aqi-357-11020495/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "MEHMOOD",
+      "clue": "Legendary classic Bollywood comic actor and slapstick king",
+      "topic": "entertainment",
+      "source": {
+        "title": "Angered by Rajesh Khanna’s tantrums, Mehmood slapped him: ‘Hoga star apne ghar pe’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/when-mehmood-slapped-rajesh-khanna-for-tardiness-11020853/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "MAFIA",
+      "clue": "Underworld criminal syndicate targeted by UP bulldozers",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Bulldozers at centre of BJP campaign in UP: ‘Mafia par loha yeh garam hai’",
+        "url": "https://indianexpress.com/article/india/bulldozers-at-centre-of-bjp-campaign-in-up-mafia-par-loha-yeh-garam-hai-11020541/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "DEMAND",
+      "clue": "Extortionist recruitment fee requested by fake job scammers",
+      "topic": "current_affairs",
+      "source": {
+        "title": "3 interview rounds, then a Rs 36,000 demand: Inside India’s job scam racket",
+        "url": "https://indianexpress.com/article/technology/inside-india-job-scam-racket-the-safe-side-11019699/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "BOXING",
+      "clue": "Annual December 26 cricket match tradition down under",
+      "topic": "sports",
+      "source": {
+        "title": "Cummins, Hazlewood, Murphy in Australia XI for Boxing Day Test",
+        "url": "https://www.cricinfo.com/ci/content/story/1568269.html?ex_cid=OTC-RSS",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 6,
+      "answer": "QAZI",
+      "clue": "Early reality TV singing sensation from Kashmir",
+      "topic": "entertainment",
+      "source": {
+        "title": "Qazi Touqeer applauds Yung DSA’s Bigg Boss win: ‘He has seen poverty very closely’",
+        "url": "https://indianexpress.com/article/entertainment/television/qazi-touqeer-applauds-yung-dsa-bigg-boss-win-seen-poverty-very-closely-11020432/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "PROUD",
+      "clue": "Deeply gratified by a major test milestone achievement",
+      "topic": "sports",
+      "source": {
+        "title": "'Probably more resilience and character' - Latham reflects on 100-Test journey",
+        "url": "https://www.cricinfo.com/ci/content/story/1568276.html?ex_cid=OTC-RSS",
+        "published_date": "2026-12-25"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "PROUD"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": "POOR"
+        },
+        {
+          "word": "3A",
+          "guess": "MEHMOOD"
+        },
+        {
+          "word": "1D",
+          "guess": "RAHUL"
+        },
+        {
+          "word": "3D",
+          "guess": "MAFIA"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "QAZI"
+        },
+        {
+          "word": "3A",
+          "guess": "MEHMOOD"
+        },
+        {
+          "word": "4D",
+          "guess": "DASADH"
+        },
+        {
+          "word": "2D",
+          "guess": "POOR"
+        },
+        {
+          "word": "3D",
+          "guess": "MAFIA"
+        },
+        {
+          "word": "1D",
+          "guess": "RAHUL"
+        },
+        {
+          "word": "5D",
+          "guess": "ASHESN"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "POOR"
+        },
+        {
+          "word": "3D",
+          "guess": "MAFIA"
+        },
+        {
+          "word": "1D",
+          "guess": "RAHUL"
+        },
+        {
+          "word": "4D",
+          "guess": "BRIBES"
+        },
+        {
+          "word": "3A",
+          "guess": "MEHMOOD"
+        },
+        {
+          "word": "6A",
+          "guess": "QAZI"
+        },
+        {
+          "word": "5D",
+          "guess": "ASHESR"
+        },
+        {
+          "word": "7A",
+          "guess": "PROUD"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}
