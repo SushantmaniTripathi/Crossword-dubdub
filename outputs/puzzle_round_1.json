@@ -1,0 +1,232 @@
+{
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-24",
+  "grid": [
+    "TAKES####",
+    "E####R###",
+    "SHARMA###",
+    "T#L##I###",
+    "##L##S###",
+    "#BIGGEST#",
+    "##E##D#E#",
+    "##S####C#",
+    "###DUTCH#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "TAKES",
+      "clue": "Parliamentary chamber consumes legislative proposal regarding geriatric leaves",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Rajya Sabha takes up private Bill for 45-day paid elderly care leave",
+        "url": "https://indianexpress.com/article/india/rajya-sabha-takes-up-private-bill-for-45-day-paid-elderly-care-leave-11020211/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "TEST",
+      "clue": "Five-day red-ball cricket format comeback for the pacer",
+      "topic": "sports",
+      "source": {
+        "title": "Robinson savours 'surreal' No.1 ranking after triumphant Test return",
+        "url": "https://www.cricinfo.com/ci/content/story/1568130.html?ex_cid=OTC-RSS",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "RAISED",
+      "clue": "Lifted the ceiling for fiscal penal actions significantly",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Lok Sabha passes 3 GST amendment Bills; officers’ arrest powers curbed, prosecution limit raised to Rs 5 cr",
+        "url": "https://indianexpress.com/article/india/lok-sabha-passes-3-gst-amendment-bills-officers-arrest-powers-curbed-11020234/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "SHARMA",
+      "clue": "Kasautii Zindagi Kay child star getting hitched down south",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kasautii Zindagi Kay actor Shriya Sharma ties the knot in Goa. Watch",
+        "url": "https://indianexpress.com/article/entertainment/television/kasautii-zindagi-kay-actor-shriya-sharma-ties-the-knot-in-goa-watch-11019773/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "ALLIES",
+      "clue": "Coalition partners that the ruling front claims to respect",
+      "topic": "current_affairs",
+      "source": {
+        "title": "He disrespects allies, NDA never does that: Modi, Shah take a swipe at Rahul Gandhi",
+        "url": "https://indianexpress.com/article/india/pm-modi-veiled-jab-rahul-gandhi-gaddar-remark-nda-meeting-amit-shah-11020057/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "BIGGEST",
+      "clue": "Most monumental upsets and champions featured in timelines",
+      "topic": "sports",
+      "source": {
+        "title": "Sports in 2026: Biggest moments, champions, comebacks and upsets | Immersive",
+        "url": "https://indianexpress.com/article/sports/2026-year-in-sport-biggest-sporting-moments-champions-highlights-11019067/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 8,
+      "answer": "TECH",
+      "clue": "Silicon Valley giant, informally, that loves to monitor your feed",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Why India’s plan for your social media feed could worry Big Tech",
+        "url": "https://indianexpress.com/article/business/india-online-safety-consultation-opt-out-social-media-algorithms-vpn-clickbait-11019893/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "DUTCH",
+      "clue": "European nationality facing privacy heat over smart eyewear",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Meta smart glasses could face Dutch ban over privacy backlash",
+        "url": "https://indianexpress.com/article/technology/tech-news-technology/meta-smart-glasses-could-face-dutch-ban-over-privacy-backlash-11018992/",
+        "published_date": "2026-12-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "TEST"
+        },
+        {
+          "word": "5A",
+          "guess": "HISTORY"
+        },
+        {
+          "word": "1A",
+          "guess": "UPPER"
+        },
+        {
+          "word": "3A",
+          "guess": "SHRIYA"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 1
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "SHRIYA"
+        },
+        {
+          "word": "1D",
+          "guess": "TEST"
+        },
+        {
+          "word": "1A",
+          "guess": "HOUSE"
+        },
+        {
+          "word": "6D",
+          "guess": "META"
+        },
+        {
+          "word": "7A",
+          "guess": "DUTCH"
+        },
+        {
+          "word": "2D",
+          "guess": "RAISED"
+        },
+        {
+          "word": "5A",
+          "guess": "HISTEST"
+        },
+        {
+          "word": "4D",
+          "guess": "ALLIES"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "META"
+        },
+        {
+          "word": "1A",
+          "guess": "HOUSE"
+        },
+        {
+          "word": "7A",
+          "guess": "DUTCH"
+        },
+        {
+          "word": "2D",
+          "guess": "RAISED"
+        },
+        {
+          "word": "4D",
+          "guess": "ALLIES"
+        },
+        {
+          "word": "3A",
+          "guess": "SHRIYA"
+        },
+        {
+          "word": "5A",
+          "guess": "HISTRES"
+        },
+        {
+          "word": "1D",
+          "guess": "TEST"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}
