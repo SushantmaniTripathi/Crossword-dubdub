@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-31",
+  "grid": [
+    "O#ORGANS#",
+    "L######T#",
+    "DIRECTOR#",
+    "E######I#",
+    "R#M##H#K#",
+    "#DEPLOYED",
+    "##T##U#R#",
+    "#CROSSES#",
+    "##O##E###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "OLDER",
+      "clue": "More advanced in age, like a child viewing NFL memorabilia.",
+      "topic": "sports",
+      "source": {
+        "title": "Josh Allen's Daughter Harper May One Day Discover What Her Father Has Been Quietly Saving From His NFL Career",
+        "url": "https://sports.ndtv.com/us/nfl/josh-allens-daughter-harper-may-one-day-discover-what-her-father-has-been-quietly-saving-from-his-nfl-career-12535671#publisher=newsstand",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "ORGANS",
+      "clue": "Internal body parts that failed the unfortunate tusker in transit.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Pencil Kore’s death: Inquiry finds severe injury led to death, says tusker should have been ‘stabilised before transport’",
+        "url": "https://www.thehindu.com/news/national/karnataka/pencil-kores-death-inquiry-finds-severe-injury-led-to-death-says-tusker-should-have-been-stabilised-before-transport/article71877277.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "STRIKERS",
+      "clue": "Adelaide cricket players tasked with piling on the runs.",
+      "topic": "sports",
+      "source": {
+        "title": "Stokes' all-round show takes Adelaide Strikers to the top",
+        "url": "https://www.cricinfo.com/ci/content/story/1569905.html?ex_cid=OTC-RSS",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "DIRECTOR",
+      "clue": "An administrative rank held by the President's private secretary.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Meet IAS Officer Debasweta Banik, Re-Designated As President's Private Secretary",
+        "url": "https://www.ndtv.com/education/debasweta-banik-re-designated-as-director-level-private-secretary-to-president-droupadi-murmu-12535224#publisher=newsstand",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "METRO",
+      "clue": "A rapid urban transit system expanding across Hyderabad city.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Big decisions ahead in 2027 for Hyderabad Metro Rail expansion",
+        "url": "https://www.thehindu.com/news/cities/Hyderabad/big-decisions-ahead-in-2027-for-hyderabad-metro-rail-expansion/article71875588.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "HOUSE",
+      "clue": "A physical structure serving as a shelter or art installation.",
+      "topic": "entertainment",
+      "source": {
+        "title": "A multi-media art exhibition in Thiruvananthapuram, where structures are shelters and cages",
+        "url": "https://www.thehindu.com/entertainment/art/a-art-exhibition-in-thiruvananthapuram-egg-nest-house-country-universe/article71872145.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "DEPLOYED",
+      "clue": "Stationed green volunteers at the Kerala school festival venues.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Kerala school arts festival to get a green makeover with novel waste management initiatives",
+        "url": "https://www.thehindu.com/news/national/kerala/kerala-school-arts-festival-to-get-a-green-makeover-with-novel-waste-management-initiatives/article71876250.ece",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "CROSSES",
+      "clue": "Surpasses a specific financial milestone in global film earnings.",
+      "topic": "entertainment",
+      "source": {
+        "title": "King Box Office Collection Day 7: Shah Rukh Khan's Film Crosses Rs 400 Crore Worldwide",
+        "url": "https://www.ndtv.com/entertainment/king-box-office-collection-day-7-shah-rukh-khan-film-crosses-rs-400-crore-worldwide-12532993#publisher=newsstand",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "OLDER"
+        },
+        {
+          "word": "3D",
+          "guess": "STRIKERS"
+        },
+        {
+          "word": "4A",
+          "guess": "DIRECTOR"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "CROSSES"
+        },
+        {
+          "word": "5D",
+          "guess": "METRO"
+        },
+        {
+          "word": "7A",
+          "guess": "DELEGATE"
+        },
+        {
+          "word": "6D",
+          "guess": "BASES"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "HOUSE"
+        },
+        {
+          "word": "8A",
+          "guess": "CROSSES"
+        },
+        {
+          "word": "5D",
+          "guess": "METRO"
+        },
+        {
+          "word": "7A",
+          "guess": "RECYCLER"
+        },
+        {
+          "word": "3D",
+          "guess": "STRIKERS"
+        },
+        {
+          "word": "2A",
+          "guess": "LUNGSS"
+        },
+        {
+          "word": "4A",
+          "guess": "DIRECTOR"
+        },
+        {
+          "word": "1D",
+          "guess": "OLDER"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "METRO"
+        },
+        {
+          "word": "7A",
+          "guess": "DEPLOYED"
+        },
+        {
+          "word": "2A",
+          "guess": "ORGANS"
+        },
+        {
+          "word": "4A",
+          "guess": "DIRECTOR"
+        },
+        {
+          "word": "3D",
+          "guess": "STRIKERS"
+        },
+        {
+          "word": "8A",
+          "guess": "CROSSES"
+        },
+        {
+          "word": "6D",
+          "guess": "HOUSE"
+        },
+        {
+          "word": "1D",
+          "guess": "OLDER"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}
