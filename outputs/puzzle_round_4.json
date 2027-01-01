@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-27",
+  "grid": [
+    "##K######",
+    "##H###S##",
+    "PLANS#E##",
+    "O#N#H#E##",
+    "T##MARK##",
+    "T###S####",
+    "E###TOWN#",
+    "R###R####",
+    "##RAILWAY"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "KHAN",
+      "clue": "Bollywood superstar Salman who keeps exasperating his devoted fanbase",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dear Salman Khan, you are making it increasingly difficult to be your fan, but we still love you",
+        "url": "https://indianexpress.com/article/entertainment/opinion-entertainment/salman-khan-is-making-it-increasingly-difficult-to-be-his-fan-but-we-still-love-you-11020744/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "SEEK",
+      "clue": "Strive or search for a victory during international cricket matches",
+      "topic": "sports",
+      "source": {
+        "title": "Sri Lanka seek to fix power game as India chase another milestone",
+        "url": "https://www.cricinfo.com/ci/content/story/1568382.html?ex_cid=OTC-RSS",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "PLANS",
+      "clue": "Arranges or intends upcoming actions regarding diplomatic border issues",
+      "topic": "current_affairs",
+      "source": {
+        "title": "All eyes on India-Bangladesh border as Sheikh Hasina plans to return home today",
+        "url": "https://indianexpress.com/article/india/sheikh-hasina-return-bangladesh-border-petrapole-security-awami-league-11023297/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "POTTER",
+      "clue": "Famous magical boy wizard created by British author JK Rowling",
+      "topic": "entertainment",
+      "source": {
+        "title": "Harry Potter Easter eggs: Scabbers at Godric’s Hollow, tribute to JK Rowling’s first book",
+        "url": "https://indianexpress.com/article/entertainment/web-series/harry-potter-easter-eggs-scabbers-godrics-hollow-jk-rowlings-first-book-11022423/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "SHASTRI",
+      "clue": "Outspoken former Indian cricket team coach and commentator Ravi",
+      "topic": "sports",
+      "source": {
+        "title": "‘Played for 15 years, talked for 50’: Kapil Dev on his respect for Sunil Gavaskar, Ravi Shastri as commentators",
+        "url": "https://indianexpress.com/article/sports/cricket/kapil-dev-sunil-gavaskar-ravi-shastri-harsha-bhogle-gautam-gambhir-commentators-respect-11022702/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "MARK",
+      "clue": "Leave a lasting impression or notable footprint in public life",
+      "topic": "current_affairs",
+      "source": {
+        "title": "TDB Board chief K Jayakumar, who made mark in world of film & books, dies while reviewing Sabarimala preparation",
+        "url": "https://indianexpress.com/article/india/kerala-tdb-board-chief-k-jayakumar-dead-sabarimala-temple-11023248/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "TOWN",
+      "clue": "Small urban municipality or settlement remembering a tragic mining disaster",
+      "topic": "current_affairs",
+      "source": {
+        "title": "375 men went down a mine and never returned. 51 years on, a Jharkhand town remembers",
+        "url": "https://indianexpress.com/article/india/chasnala-to-chinakuri-two-mine-tragedies-51-years-apart-11022172/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "RAILWAY",
+      "clue": "Massive public transport network employing high-earning ticket examiners",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Meet North Central Railway’s first crorepati TTE: How Mathura’s Vipin Kumar earned over Rs 1 crore",
+        "url": "https://indianexpress.com/article/india/mathura-crorepati-tte-vipin-kumar-1-crore-ticket-checking-11022388/",
+        "published_date": "2026-12-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "HUNT"
+        },
+        {
+          "word": "4D",
+          "guess": "SHASTRI"
+        },
+        {
+          "word": "5A",
+          "guess": "MARK"
+        },
+        {
+          "word": "6A",
+          "guess": "TOWN"
+        },
+        {
+          "word": "3A",
+          "guess": "MAPPS"
+        },
+        {
+          "word": "7A",
+          "guess": "RAILWAY"
+        },
+        {
+          "word": "1D",
+          "guess": "BHOI"
+        },
+        {
+          "word": "3D",
+          "guess": "POTTER"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BHAU"
+        },
+        {
+          "word": "3D",
+          "guess": "POTTER"
+        },
+        {
+          "word": "3A",
+          "guess": "PLANS"
+        },
+        {
+          "word": "4D",
+          "guess": "SHASTRI"
+        },
+        {
+          "word": "6A",
+          "guess": "TOWN"
+        },
+        {
+          "word": "5A",
+          "guess": "MARK"
+        },
+        {
+          "word": "2D",
+          "guess": "SEEK"
+        },
+        {
+          "word": "7A",
+          "guess": "RAILWAY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "MADE"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": "LINES"
+        },
+        {
+          "word": "7A",
+          "guess": "RAILWAY"
+        },
+        {
+          "word": "4D",
+          "guess": "SHASTRI"
+        },
+        {
+          "word": "1D",
+          "guess": "BHOI"
+        },
+        {
+          "word": "2D",
+          "guess": "SEEK"
+        },
+        {
+          "word": "3D",
+          "guess": "POTTER"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}
