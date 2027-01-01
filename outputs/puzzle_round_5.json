@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-28",
+  "grid": [
+    "#R#######",
+    "#AFRICA##",
+    "#I###H#G#",
+    "#L##TOUR#",
+    "#W###P#O#",
+    "BAHU#PAUL",
+    "#Y###E#N#",
+    "####BRAD#",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "RAILWAY",
+      "clue": "National transport network laying iron tracks toward the northern hills",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Two new railway lines proposed in Jammu region; Final Location Surveys being sanctioned",
+        "url": "https://indianexpress.com/article/india/jammu-two-new-railway-lines-final-location-survey-11023517/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "AFRICA",
+      "clue": "Southern continent whose cricket captain faces a hand injury concern",
+      "topic": "sports",
+      "source": {
+        "title": "Bavuma to be assessed after experiencing 'discomfort' in right hand",
+        "url": "https://www.cricinfo.com/ci/content/story/1568565.html?ex_cid=OTC-RSS",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "CHOPPER",
+      "clue": "Rotary aircraft deployed for high-profile political transit near eastern borders",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Special flight from Delhi, chopper from Kolkata: Sheikh Hasina’s journey to border",
+        "url": "https://indianexpress.com/article/india/sheikh-hasina-took-special-flight-from-delhi-to-kolkata-on-way-to-petrapole-border-in-a-chopper-11023533/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "GROUND",
+      "clue": "Mutual territory or shared basis found between neighboring states in water disputes",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Mahanadi breakthrough? Odisha, Chhattisgarh find common ground on water-sharing",
+        "url": "https://indianexpress.com/article/india/mahanadi-breakthrough-odisha-chhattisgarh-find-common-ground-on-water-sharing-11024537/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 5,
+      "answer": "TOUR",
+      "clue": "At the 2026 Blenders Pride Fashion ____, designer Masaba Gupta brought her fashion journey to the star-studded ramp",
+      "topic": "entertainment",
+      "source": {
+        "title": "Masaba Gupta’s three-act solo showcase celebrates tropical cheer, heritage craft and evolving design",
+        "url": "https://www.thehindu.com/life-and-style/fashion/masaba-guptas-three-act-solo-showcase-celebrates-tropical-cheer-heritage-craft-and-evolving-design/article71853014.ece",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "BAHU",
+      "clue": "Traditional television daughter-in-law character played by Sakshi Tanwar in upcoming thrillers",
+      "topic": "entertainment",
+      "source": {
+        "title": "Baawri trailer: Saas-bahu Sakshi Tanwar, Taapsee Pannu are on trail of a serial killer",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/baawri-trailer-saas-bahu-sakshi-tanwar-taapsee-pannu-are-on-trail-of-a-serial-killer-11023817/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 6,
+      "answer": "PAUL",
+      "clue": "Actor Anson featured alongside Jayasurya in the intense investigative action release",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Operation Tral’ trailer: Jayasurya and Ritika Singh raise the stakes in investigative action thriller",
+        "url": "https://www.thehindu.com/entertainment/movies/operation-tral-the-investigative-action-thriller-jayasurya-and-ritika-singh-ratheesh-vega/article71864442.ece",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 5,
+      "answer": "BRAD",
+      "clue": "Hollywood actor Pitt headlining David Fincher satirical black comedy production",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘The Further Mis-Adventures of Cliff Booth’ movie review: Brad Pitt coasts on a tide of sunshine, stellar sound and sparkling dialogue",
+        "url": "https://www.thehindu.com/entertainment/movies/the-further-mis-adventures-of-cliff-booth-movie-review-brad-pitt-quentin-tarantino-david-fincher-once-upon-a-time-in-hollywood/article71864757.ece",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "AFRICA"
+        },
+        {
+          "word": "3D",
+          "guess": "CHOPPER"
+        },
+        {
+          "word": "7A",
+          "guess": "PAUL"
+        },
+        {
+          "word": "5A",
+          "guess": "TOUR"
+        },
+        {
+          "word": "4D",
+          "guess": "GROUND"
+        },
+        {
+          "word": "8A",
+          "guess": "BRAD"
+        },
+        {
+          "word": "1D",
+          "guess": "RAILWAY"
+        },
+        {
+          "word": "6A",
+          "guess": "BAHU"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "TOUR"
+        },
+        {
+          "word": "8A",
+          "guess": "BRAD"
+        },
+        {
+          "word": "7A",
+          "guess": "PAUL"
+        },
+        {
+          "word": "6A",
+          "guess": "BAHU"
+        },
+        {
+          "word": "4D",
+          "guess": "GROUND"
+        },
+        {
+          "word": "3D",
+          "guess": "CHOPPER"
+        },
+        {
+          "word": "2A",
+          "guess": "AFRICA"
+        },
+        {
+          "word": "1D",
+          "guess": "RAILWAY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "COMMON"
+        },
+        {
+          "word": "1D",
+          "guess": "RAILWAY"
+        },
+        {
+          "word": "3D",
+          "guess": "CHOPPER"
+        },
+        {
+          "word": "2A",
+          "guess": "AFRICA"
+        },
+        {
+          "word": "7A",
+          "guess": "PAUL"
+        },
+        {
+          "word": "6A",
+          "guess": "BAHU"
+        },
+        {
+          "word": "5A",
+          "guess": "TOUR"
+        },
+        {
+          "word": "8A",
+          "guess": "BRAD"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}
