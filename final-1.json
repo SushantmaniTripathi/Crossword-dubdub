@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-29",
+  "grid": [
+    "##MARKET#",
+    "#B#L#####",
+    "#A#L#####",
+    "#SEIZURES",
+    "#I#A##A#T",
+    "SCENE#C#A",
+    "###C##E#R",
+    "##DEPOSIT",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "MARKET",
+      "clue": "Trading floor where labor supply meets employment demand",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Health and education as job creators",
+        "url": "https://www.thehindu.com/business/Economy/health-and-education-as-job-creators/article71865097.ece",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "ALLIANCE",
+      "clue": "Streaming pact uniting strangers locked inside a house",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bigg Boss, Lock Upp, Alliance: Why streaming platforms are paying crores to lock strangers in a house?",
+        "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-lock-upp-alliance-why-streaming-platforms-are-paying-crores-to-lock-strangers-in-a-house-11017843/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "BASIC",
+      "clue": "Unpretentious vehicle driven by actor John Abraham personally",
+      "topic": "entertainment",
+      "source": {
+        "title": "John Abraham says he drives a basic car: ‘I am my own driver, manager, bodyguard’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/john-abraham-says-he-drives-a-basic-car-i-am-my-own-driver-manager-bodyguard-11025109/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "SEIZURES",
+      "clue": "Confiscations of illegally mined minerals jumping fivefold",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Illegally mined mineral seizures jump 5x to Rs 4,045 cr in FY26; court cases fall 88%",
+        "url": "https://indianexpress.com/article/business/illegally-mined-mineral-seizures-jump-5x-to-rs-4045-cr-in-fy26-court-cases-fall-88-11026008/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "RACES",
+      "clue": "Mysuru events featuring Shibra in the spotlight",
+      "topic": "sports",
+      "source": {
+        "title": "Mysuru races: Shibra for the feature event",
+        "url": "https://www.thehindu.com/sport/races/mysuru-races-shibra-for-the-feature-event/article71868750.ece",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "START",
+      "clue": "Begin doubting oneself or fearing failure on the pitch",
+      "topic": "sports",
+      "source": {
+        "title": "Urvil Patel: 'I don't start doubting myself or thinking about failure'",
+        "url": "https://www.cricinfo.com/ci/content/story/1568707.html?ex_cid=OTC-RSS",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "SCENE",
+      "clue": "Controversial film segment removed from Shah Rukh Khan promos",
+      "topic": "entertainment",
+      "source": {
+        "title": "Amid Backlash, New Promo Of Shah Rukh Khan's King Skips Controversial Durga Puja Scene",
+        "url": "https://www.ndtv.com/entertainment/amid-backlash-new-promo-of-shah-rukh-khans-king-skips-controversial-durga-puja-scene-12527182#publisher=newsstand",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "answer": "DEPOSIT",
+      "clue": "Savings sum held by households in resilient banking institutions",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Households account for 58.3% of deposits, banks remained ‘resilient’ amid global uncertainties: RBI",
+        "url": "https://www.thehindu.com/business/Economy/households-account-for-583-of-deposits-banks-remained-resilient-amid-global-uncertainties-rbi/article71868156.ece",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "RACES"
+        },
+        {
+          "word": "6D",
+          "guess": "CHOKE"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": "SEIZURES"
+        },
+        {
+          "word": "3D",
+          "guess": "BASIS"
+        },
+        {
+          "word": "2D",
+          "guess": "ALLIANCE"
+        },
+        {
+          "word": "7A",
+          "guess": "SCENE"
+        },
+        {
+          "word": "1A",
+          "guess": "MARKET"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "BASIX"
+        },
+        {
+          "word": "7A",
+          "guess": "SCENE"
+        },
+        {
+          "word": "2D",
+          "guess": "ALLIANCE"
+        },
+        {
+          "word": "1A",
+          "guess": "MARKET"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": "SEIZURES"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "RACES"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "MARKET"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": "SEIZURES"
+        },
+        {
+          "word": "2D",
+          "guess": "ALLIANCE"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "JESUS"
+        },
+        {
+          "word": "7A",
+          "guess": "SCENE"
+        },
+        {
+          "word": "5D",
+          "guess": "RACES"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}
