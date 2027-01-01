@@ -1,0 +1,228 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-26",
+  "grid": [
+    "##CHIEFS#",
+    "##O####C#",
+    "##N####E#",
+    "##T#K##N#",
+    "#DELHI#E#",
+    "C#S#A####",
+    "ANTONI###",
+    "L########",
+    "LACHLAN##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "CHIEFS",
+      "clue": "Top law enforcement heads targeted in recent NCERT counterfeit book raids",
+      "topic": "current_affairs",
+      "source": {
+        "title": "FIRs, seizures, letters to police chiefs: Big NCERT crackdown on textbook piracy",
+        "url": "https://indianexpress.com/article/india/ncert-textbook-piracy-crackdown-11021984/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "CONTEST",
+      "clue": "Promising sporting battle spoiled by persistent Melbourne downpours",
+      "topic": "sports",
+      "source": {
+        "title": "Jamieson matches Hadlee with 100th wicket but rain spoils Boxing Day",
+        "url": "https://www.cricinfo.com/ci/content/story/1568334.html?ex_cid=OTC-RSS",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "SCENE",
+      "clue": "Disputed cinematic segment quietly edited out of Bollywood superstar projects",
+      "topic": "entertainment",
+      "source": {
+        "title": "Durga Puja pandal scene cut from King after controversy, SRK says, ‘Only intention was to entertain you’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/durga-puja-pandal-scene-cut-from-srk-starrer-king-after-controversy-11022220/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "KHAN",
+      "clue": "Famous Bollywood surname behind high-profile directorial and acting debuts",
+      "topic": "entertainment",
+      "source": {
+        "title": "Aryan Khan was reluctant to act in King, came up with idea of burning Shah Rukh Khan’s photo",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/how-aryan-khan-planned-cameo-in-shah-rukh-khan-king-11021922/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "DELHI",
+      "clue": "Northern metropolitan capital tracking soaring precious metal bullion rates daily",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Gold Rate Today, December 26: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities",
+        "url": "https://indianexpress.com/article/india/gold-rate-today-december-26-check-18-22-and-24-carat-gold-prices-in-chennai-mumbai-delhi-kolkata-and-other-cities-11021548/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 6,
+      "col": 1,
+      "answer": "CALL",
+      "clue": "Publicly shout out or summon someone during social media controversies",
+      "topic": "entertainment",
+      "source": {
+        "title": "Genelia Deshmukh addresses feminism row, says she will call out ‘uncalled-for male-bashing’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/genelia-deshmukh-addresses-feminism-row-says-she-will-call-out-uncalled-for-male-bashing-11021961/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "ANTONI",
+      "clue": "First name of the Polish diplomat eyeing expanded bilateral commerce",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India, Poland eye doubling trade by 2030: Polish envoy Piotr Antoni Switalski",
+        "url": "https://indianexpress.com/article/business/india-poland-eye-doubling-trade-by-2030-polish-envoy-piotr-antoni-switalski-11022242/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "LACHLAN",
+      "clue": "Cricketer who shares his name with a famous Scottish lake or a Sydney river",
+      "topic": "sports",
+      "source": {
+        "title": "Davies, Dwarshuis star as Sixers do the double over Heat",
+        "url": "https://www.cricinfo.com/ci/content/story/1568370.html?ex_cid=OTC-RSS",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "LOCHLAN"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 0
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "TAGS"
+        },
+        {
+          "word": "3D",
+          "guess": "KHAN"
+        },
+        {
+          "word": "2D",
+          "guess": "SCENE"
+        },
+        {
+          "word": "4A",
+          "guess": "DELHI"
+        },
+        {
+          "word": "1A",
+          "guess": "CHIEFS"
+        },
+        {
+          "word": "1D",
+          "guess": "CRICKET"
+        },
+        {
+          "word": "6A",
+          "guess": "PIOTRS"
+        },
+        {
+          "word": "7A",
+          "guess": "EDWARDS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "DELHI"
+        },
+        {
+          "word": "1A",
+          "guess": "POLICE"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "KHAN"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "NAME"
+        },
+        {
+          "word": "2D",
+          "guess": "SCENE"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}
