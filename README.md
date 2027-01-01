@@ -3,7 +3,30 @@
 An autonomous Creator agent that turns real daily Indian news into **9×9, 8-word connected crosswords** and improves itself across **5 distinct news days** using only how 3 stateless, blind Player personas (`sports_fan`, `entertainment_fan`, `current_affairs_fan`) play them — targeting **5–6 solved words out of 8** per persona.
 
 **Live Playable Demo:** https://sushantmanitripathi.github.io/Crossword-dubdub/  
+
 Play `final-1`–`final-3` on desktop or mobile (no backend required; static GitHub Pages build) and inspect the Creator's learning curve.
+
+## Quick Start
+
+Zero external Python packages required (pure stdlib).
+
+```powershell
+# Run 5 distinct training days + 3 unseen final days (one command)
+python run.py
+
+# Or pass custom distinct dates and re-fetch live Indian RSS feeds
+python run.py --refresh --train-dates YYYY-MM-DD,... --final-dates YYYY-MM-DD,...
+
+# Validate the 3 submission puzzles with the official checker
+python check_puzzle.py final-1.json final-2.json final-3.json
+
+# Run unit tests
+python -m unittest discover -s tests -v
+
+# Launch the local interactive crossword UI
+python ui_server.py
+```
+
 
 ## Unseen 3-Day Results (Baseline vs. Learned Creator)
 
@@ -42,27 +65,6 @@ Pure Python stdlib handles everything deterministic — RSS fetching (`news.py`)
 1. **Batched clue writing** (`role="creator"`): 1 JSON call writes all 8 clues for the placed words (plus 1 retry call only if a clue leaks its answer).
 2. **Blind player guesses** (`role="player"`): 1 short call per attempted clue receiving only the persona's allowed news context (`full_article` or `headline_only`), clue, length, and crossing pattern.
 3. **Round reflection** (`role="creator"`): 1 short call per training round summarizing a clue-crafting lesson for the next round.
-
-## Quick Start
-
-Zero external Python packages required (pure stdlib).
-
-```powershell
-# Run 5 distinct training days + 3 unseen final days (one command)
-python run.py
-
-# Or pass custom distinct dates and re-fetch live Indian RSS feeds
-python run.py --refresh --train-dates YYYY-MM-DD,... --final-dates YYYY-MM-DD,...
-
-# Validate the 3 submission puzzles with the official checker
-python check_puzzle.py final-1.json final-2.json final-3.json
-
-# Run unit tests
-python -m unittest discover -s tests -v
-
-# Launch the local interactive crossword UI
-python ui_server.py
-```
 
 ## Live LLM Configuration (`.env`, gitignored)
 
