@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline-1",
+  "news_date": "2026-12-29",
+  "grid": [
+    "##H###F##",
+    "##E###A##",
+    "##LEGALLY",
+    "C#D###L##",
+    "R###POOL#",
+    "O##B##U##",
+    "REQUEST##",
+    "E##Y#####",
+    "#POSTS###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "HELD",
+      "clue": "Grip possessed by a commentator according to a fierce coach",
+      "topic": "sports",
+      "source": {
+        "title": "‘I was collateral damage’: Bhogle opens up on Gambhir’s ‘never held a bat’ comment",
+        "url": "https://indianexpress.com/article/sports/cricket/harsha-bhogle-reacts-gautam-gambir-never-held-bat-comment-rcb-podcast-11024962/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "FALLOUT",
+      "clue": "What drops out after a canceled franchise thriller",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ranveer Singh's Don 3 Fallout To Kriti Sanon's Rakhi Ad Row: 10 Biggest Controversies Of 2026",
+        "url": "https://www.ndtv.com/entertainment/ranveer-singhs-don-3-fallout-to-kriti-sanons-rakhi-ad-row-10-biggest-controversies-of-2026-12526393#publisher=newsstand",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "LEGALLY",
+      "clue": "By the book, much like a former premier crossing the border",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Sheikh Hasina came into India legally at request of Bangladesh: MEA",
+        "url": "https://indianexpress.com/article/india/sheikh-hasina-came-into-india-legally-request-bangladesh-government-mea-11025828/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "CRORE",
+      "clue": "Ten million units mentioned by a relentless railway fine collector",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Northeast Frontier Railway’s first crorepati ticket checker: Meet Harjyoti Baishya, who collected Rs 1.14 crore in fines",
+        "url": "https://indianexpress.com/article/india/northeast-frontier-railway-first-crorepati-tte-harjyoti-baishya-11025880/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "answer": "POOL",
+      "clue": "Collected reservoir of skilled labor discussed by economists",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Health and education as job creators",
+        "url": "https://www.thehindu.com/business/Economy/health-and-education-as-job-creators/article71865097.ece",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 4,
+      "answer": "BUYS",
+      "clue": "Acquires properties using digital video earnings at age twenty-seven",
+      "topic": "entertainment",
+      "source": {
+        "title": "Archana Puran Singh’s son Ayushmaan buys 3-BHK at 27 with YouTube, Instagram earnings",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/archana-puran-singh-son-ayushmaan-buys-3-bhk-at-27-with-youtube-instagram-earnings-home-tour-11025346/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "REQUEST",
+      "clue": "Formal asking that brought a neighboring leader across our frontier",
+      "topic": "current_affairs",
+      "source": {
+        "title": "January 4 Tata Trusts meeting under spotlight amid Charity Commissioner’s warning",
+        "url": "https://www.thehindu.com/business/Industry/january-4-tata-trusts-meeting-under-spotlight-amid-charity-commissioners-warning/article71869720.ece",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "POSTS",
+      "clue": "Unfilled seats highlighted by a parliamentary committee panel",
+      "topic": "current_affairs",
+      "source": {
+        "title": "House panel flags vacant posts at National Test House",
+        "url": "https://indianexpress.com/article/india/national-test-house-staff-shortage-parliamentary-panel-report-11024842/",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MIKE"
+        },
+        {
+          "word": "6D",
+          "guess": "BUYS"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "SUMMONS"
+        },
+        {
+          "word": "5A",
+          "guess": "POOL"
+        },
+        {
+          "word": "2D",
+          "guess": "DROPOUT"
+        },
+        {
+          "word": "4D",
+          "guess": "CRORE"
+        },
+        {
+          "word": "3A",
+          "guess": "LAWFULL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "BUYS"
+        },
+        {
+          "word": "2D",
+          "guess": "TRAILER"
+        },
+        {
+          "word": "8A",
+          "guess": "POSTS"
+        },
+        {
+          "word": "7A",
+          "guess": "SUMMONS"
+        },
+        {
+          "word": "5A",
+          "guess": "POOL"
+        },
+        {
+          "word": "1D",
+          "guess": "BIAS"
+        },
+        {
+          "word": "4D",
+          "guess": "CRORE"
+        },
+        {
+          "word": "3A",
+          "guess": "LAWFULL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "POOL"
+        },
+        {
+          "word": "4D",
+          "guess": "CRORE"
+        },
+        {
+          "word": "7A",
+          "guess": "REQUEST"
+        },
+        {
+          "word": "8A",
+          "guess": "VACAT"
+        },
+        {
+          "word": "3A",
+          "guess": "LEGALLY"
+        },
+        {
+          "word": "2D",
+          "guess": "FALLOUT"
+        },
+        {
+          "word": "6D",
+          "guess": "BUYS"
+        },
+        {
+          "word": "1D",
+          "guess": "BALL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}
