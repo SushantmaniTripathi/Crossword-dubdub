@@ -1,0 +1,334 @@
+{
+  "topic_weights": {
+    "sports": 0.265,
+    "entertainment": 0.308,
+    "current_affairs": 0.427
+  },
+  "clue_clarity": 0.58,
+  "target_cross_topic_ratio": 0.63,
+  "preferred_min_len": 5,
+  "preferred_max_len": 8,
+  "bad_words": [
+    "BIGGEST",
+    "SHARMA",
+    "TAKES",
+    "TECH",
+    "BOXING",
+    "DEMAND",
+    "ANTONI",
+    "CALL",
+    "CONTEST",
+    "LACHLAN",
+    "KHAN",
+    "PLANS"
+  ],
+  "reflections": [
+    {
+      "round": 1,
+      "news_date": "2026-12-24",
+      "per_persona_solved": {
+        "sports_fan": 1,
+        "entertainment_fan": 4,
+        "current_affairs_fan": 4
+      },
+      "in_band_count": 0,
+      "give_up_personas": [
+        "sports_fan"
+      ],
+      "hard_personas": [
+        "sports_fan",
+        "entertainment_fan",
+        "current_affairs_fan"
+      ],
+      "easy_personas": [],
+      "flagged_words": [
+        "BIGGEST",
+        "SHARMA",
+        "TAKES",
+        "TECH"
+      ],
+      "old_clarity": 0.24,
+      "new_clarity": 0.52,
+      "old_cross_topic": 0.15,
+      "new_cross_topic": 0.35,
+      "old_weights": {
+        "sports": 0.16,
+        "entertainment": 0.24,
+        "current_affairs": 0.6
+      },
+      "new_weights": {
+        "sports": 0.218,
+        "entertainment": 0.18,
+        "current_affairs": 0.602
+      },
+      "llm_lesson": "Prioritize mainstream sports terminology and universal sports figures, avoiding niche jargon like 'sports_fan', while maintaining clear, direct definitions for high-miss words.",
+      "lesson": "Round 1 (2026-12-24): sports=1/8, ent=4/8, ca=4/8 (0/3 in [5-6] target, 1 give-up(s)). Changed clarity 0.24->0.52, cross_topic 0.15->0.35, weights={'sports': 0.218, 'entertainment': 0.18, 'current_affairs': 0.602}. Lesson: Prioritize mainstream sports terminology and universal sports figures, avoiding niche jargon like 'sports_fan', while maintaining clear, direct definitions for high-miss words."
+    },
+    {
+      "round": 2,
+      "news_date": "2026-12-25",
+      "per_persona_solved": {
+        "sports_fan": 5,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 6
+      },
+      "in_band_count": 3,
+      "give_up_personas": [],
+      "hard_personas": [],
+      "easy_personas": [],
+      "flagged_words": [
+        "BOXING",
+        "DEMAND"
+      ],
+      "old_clarity": 0.52,
+      "new_clarity": 0.52,
+      "old_cross_topic": 0.35,
+      "new_cross_topic": 0.35,
+      "old_weights": {
+        "sports": 0.218,
+        "entertainment": 0.18,
+        "current_affairs": 0.602
+      },
+      "new_weights": {
+        "sports": 0.235,
+        "entertainment": 0.203,
+        "current_affairs": 0.562
+      },
+      "llm_lesson": "Ensure multi-meaning words like BOXING and DEMAND have tighter contextual constraints to prevent solver confusion while maintaining fair cross-referencing.",
+      "lesson": "Round 2 (2026-12-25): sports=5/8, ent=5/8, ca=6/8 (3/3 in [5-6] target, 0 give-up(s)). Changed clarity 0.52->0.52, cross_topic 0.35->0.35, weights={'sports': 0.235, 'entertainment': 0.203, 'current_affairs': 0.562}. Lesson: Ensure multi-meaning words like BOXING and DEMAND have tighter contextual constraints to prevent solver confusion while maintaining fair cross-referencing."
+    },
+    {
+      "round": 3,
+      "news_date": "2026-12-26",
+      "per_persona_solved": {
+        "sports_fan": 0,
+        "entertainment_fan": 4,
+        "current_affairs_fan": 3
+      },
+      "in_band_count": 0,
+      "give_up_personas": [
+        "sports_fan"
+      ],
+      "hard_personas": [
+        "sports_fan",
+        "entertainment_fan",
+        "current_affairs_fan"
+      ],
+      "easy_personas": [],
+      "flagged_words": [
+        "ANTONI",
+        "CALL",
+        "CONTEST",
+        "LACHLAN"
+      ],
+      "old_clarity": 0.52,
+      "new_clarity": 0.8,
+      "old_cross_topic": 0.35,
+      "new_cross_topic": 0.55,
+      "old_weights": {
+        "sports": 0.235,
+        "entertainment": 0.203,
+        "current_affairs": 0.562
+      },
+      "new_weights": {
+        "sports": 0.186,
+        "entertainment": 0.32,
+        "current_affairs": 0.494
+      },
+      "llm_lesson": "Provide clearer definitions for niche names (like LACHLAN and ANTONI) and lower cross-topic hurdles to rescue struggling sports categories.",
+      "lesson": "Round 3 (2026-12-26): sports=0/8, ent=4/8, ca=3/8 (0/3 in [5-6] target, 1 give-up(s)). Changed clarity 0.52->0.8, cross_topic 0.35->0.55, weights={'sports': 0.186, 'entertainment': 0.32, 'current_affairs': 0.494}. Lesson: Provide clearer definitions for niche names (like LACHLAN and ANTONI) and lower cross-topic hurdles to rescue struggling sports categories."
+    },
+    {
+      "round": 4,
+      "news_date": "2026-12-27",
+      "per_persona_solved": {
+        "sports_fan": 5,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 4
+      },
+      "in_band_count": 1,
+      "give_up_personas": [],
+      "hard_personas": [
+        "current_affairs_fan"
+      ],
+      "easy_personas": [
+        "entertainment_fan"
+      ],
+      "flagged_words": [
+        "KHAN",
+        "PLANS"
+      ],
+      "old_clarity": 0.8,
+      "new_clarity": 0.8,
+      "old_cross_topic": 0.55,
+      "new_cross_topic": 0.75,
+      "old_weights": {
+        "sports": 0.186,
+        "entertainment": 0.32,
+        "current_affairs": 0.494
+      },
+      "new_weights": {
+        "sports": 0.253,
+        "entertainment": 0.304,
+        "current_affairs": 0.444
+      },
+      "llm_lesson": "Raise cross-topic integration to 0.85 and focus on tightening clue clarity for high-miss proper nouns like KHAN to prevent recurring player drop-offs.",
+      "lesson": "Round 4 (2026-12-27): sports=5/8, ent=7/8, ca=4/8 (1/3 in [5-6] target, 0 give-up(s)). Changed clarity 0.8->0.8, cross_topic 0.55->0.75, weights={'sports': 0.253, 'entertainment': 0.304, 'current_affairs': 0.444}. Lesson: Raise cross-topic integration to 0.85 and focus on tightening clue clarity for high-miss proper nouns like KHAN to prevent recurring player drop-offs."
+    },
+    {
+      "round": 5,
+      "news_date": "2026-12-28",
+      "per_persona_solved": {
+        "sports_fan": 8,
+        "entertainment_fan": 8,
+        "current_affairs_fan": 7
+      },
+      "in_band_count": 0,
+      "give_up_personas": [],
+      "hard_personas": [],
+      "easy_personas": [
+        "sports_fan",
+        "entertainment_fan",
+        "current_affairs_fan"
+      ],
+      "flagged_words": [],
+      "old_clarity": 0.8,
+      "new_clarity": 0.58,
+      "old_cross_topic": 0.75,
+      "new_cross_topic": 0.63,
+      "old_weights": {
+        "sports": 0.253,
+        "entertainment": 0.304,
+        "current_affairs": 0.444
+      },
+      "new_weights": {
+        "sports": 0.265,
+        "entertainment": 0.308,
+        "current_affairs": 0.427
+      },
+      "llm_lesson": "For the next round, maintain moderate cross-topic difficulty and lower clarity slightly to target 5-6/8 scores, focusing on fresh variations for common fill words like GROUND.",
+      "lesson": "Round 5 (2026-12-28): sports=8/8, ent=8/8, ca=7/8 (0/3 in [5-6] target, 0 give-up(s)). Changed clarity 0.8->0.58, cross_topic 0.75->0.63, weights={'sports': 0.265, 'entertainment': 0.308, 'current_affairs': 0.427}. Lesson: For the next round, maintain moderate cross-topic difficulty and lower clarity slightly to target 5-6/8 scores, focusing on fresh variations for common fill words like GROUND."
+    }
+  ],
+  "history": [
+    {
+      "puzzle_id": "round-1",
+      "news_date": "2026-12-24",
+      "avg_solved": 3.0,
+      "per_persona_solved": {
+        "sports_fan": 1,
+        "entertainment_fan": 4,
+        "current_affairs_fan": 4
+      },
+      "in_band_count": 0,
+      "total_band_error": 6,
+      "give_ups": 1,
+      "give_up_personas": [
+        "sports_fan"
+      ],
+      "max_streak": 3,
+      "intersections": 8,
+      "cross_topic_intersections": 7,
+      "topic_counts": {
+        "sports": 2,
+        "entertainment": 1,
+        "current_affairs": 5
+      },
+      "score": -8.0
+    },
+    {
+      "puzzle_id": "round-2",
+      "news_date": "2026-12-25",
+      "avg_solved": 5.33,
+      "per_persona_solved": {
+        "sports_fan": 5,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 6
+      },
+      "in_band_count": 3,
+      "total_band_error": 0,
+      "give_ups": 0,
+      "give_up_personas": [],
+      "max_streak": 2,
+      "intersections": 7,
+      "cross_topic_intersections": 7,
+      "topic_counts": {
+        "sports": 2,
+        "entertainment": 2,
+        "current_affairs": 4
+      },
+      "score": 6.7
+    },
+    {
+      "puzzle_id": "round-3",
+      "news_date": "2026-12-26",
+      "avg_solved": 2.33,
+      "per_persona_solved": {
+        "sports_fan": 0,
+        "entertainment_fan": 4,
+        "current_affairs_fan": 3
+      },
+      "in_band_count": 0,
+      "total_band_error": 8,
+      "give_ups": 1,
+      "give_up_personas": [
+        "sports_fan"
+      ],
+      "max_streak": 3,
+      "intersections": 8,
+      "cross_topic_intersections": 8,
+      "topic_counts": {
+        "sports": 2,
+        "entertainment": 3,
+        "current_affairs": 3
+      },
+      "score": -10.3
+    },
+    {
+      "puzzle_id": "round-4",
+      "news_date": "2026-12-27",
+      "avg_solved": 5.33,
+      "per_persona_solved": {
+        "sports_fan": 5,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 4
+      },
+      "in_band_count": 1,
+      "total_band_error": 2,
+      "give_ups": 0,
+      "give_up_personas": [],
+      "max_streak": 3,
+      "intersections": 7,
+      "cross_topic_intersections": 7,
+      "topic_counts": {
+        "sports": 2,
+        "entertainment": 2,
+        "current_affairs": 4
+      },
+      "score": 0.3
+    },
+    {
+      "puzzle_id": "round-5",
+      "news_date": "2026-12-28",
+      "avg_solved": 7.67,
+      "per_persona_solved": {
+        "sports_fan": 8,
+        "entertainment_fan": 8,
+        "current_affairs_fan": 7
+      },
+      "in_band_count": 0,
+      "total_band_error": 5,
+      "give_ups": 0,
+      "give_up_personas": [],
+      "max_streak": 1,
+      "intersections": 9,
+      "cross_topic_intersections": 9,
+      "topic_counts": {
+        "sports": 1,
+        "entertainment": 4,
+        "current_affairs": 3
+      },
+      "score": -5.1
+    }
+  ]
+}
