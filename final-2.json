@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-30",
+  "grid": [
+    "#F#######",
+    "#I#WHITE#",
+    "#N#A####A",
+    "#DIRECTOR",
+    "#S#D##R#C",
+    "###E##A#H",
+    "JOINS#C#I",
+    "######K#V",
+    "##HOURS#E"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "FINDS",
+      "clue": "Discovers rhythm after a long bowling spell in cricket",
+      "topic": "sports",
+      "source": {
+        "title": "'Momentum's a funny thing': Nortje finds rhythm as South Africa find their edge",
+        "url": "https://www.cricinfo.com/ci/content/story/1568865.html?ex_cid=OTC-RSS",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "WHITE",
+      "clue": "Color of the ball used in limited overs cricket",
+      "topic": "sports",
+      "source": {
+        "title": "Kapp, Tryon turn on the style as South Africa square T20I series",
+        "url": "https://www.cricinfo.com/ci/content/story/1568806.html?ex_cid=OTC-RSS",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "WARDEN",
+      "clue": "Custodial official accused of mistreating students in Jharkhand",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘You are Adivasis, eat grass’: 16 Jharkhand students allege caste abuse by warden",
+        "url": "https://indianexpress.com/article/india/ranchi-jharkhand-tribal-students-leave-hostel-walk-caste-abuse-school-khunti-11026952/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "ARCHIVE",
+      "clue": "Systematic collection of historical budget records in Kashmir",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Animal genetics to ‘data nerd’: J&K officer uses AI to build Budget archive",
+        "url": "https://indianexpress.com/article/india/animal-genetics-to-data-nerd-jk-officer-uses-ai-to-build-budget-archive-11026985/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "DIRECTOR",
+      "clue": "Filmmaker who declined a luxury gift from Chiranjeevi",
+      "topic": "entertainment",
+      "source": {
+        "title": "'It Took Me Two Hours To Say No': Bobby Kolli Recalls Turning Down Chiranjeevi's Car Gift After Waltair Veerayya's Success",
+        "url": "https://www.ndtv.com/entertainment/it-took-me-two-hours-to-say-no-bobby-kolli-recalls-turning-down-chiranjeevis-car-gift-after-waltair-veerayyas-success-12530097#publisher=newsstand",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "TRACKS",
+      "clue": "Railway paths cleared of snow in the valley",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Railways deploys light engines, snow cutters to clear tracks amid snowfall in Kashmir Valley",
+        "url": "https://indianexpress.com/article/india/railways-snow-cutters-light-engines-track-clearance-kashmir-11026483/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "JOINS",
+      "clue": "Connects with the festive cinematic competition this Pongal",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Gladiators’ trailer: Ajith Kumar’s documentary on racing joins Pongal race",
+        "url": "https://www.thehindu.com/entertainment/movies/gladiators-trailer-ajith-kumar-racing-documentary-director-vijay-shalini-pongal-release/article71871622.ece",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "HOURS",
+      "clue": "Time units taken for a celebrity brand to sell out",
+      "topic": "entertainment",
+      "source": {
+        "title": "Rs 72k shoes, Rs 41k T-shirt: Amid King’s mediocre run, Aryan Khan’s brand sells out in 24 hours",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/king-mediocre-run-shah-rukh-khan-aryan-brand-rs-72000-shoes-rs-41000-tshirt-24-hours-11027186/",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "WHITE"
+        },
+        {
+          "word": "1D",
+          "guess": "FINDS"
+        },
+        {
+          "word": "2D",
+          "guess": "WARDEN"
+        },
+        {
+          "word": "4A",
+          "guess": "DIRECTOR"
+        },
+        {
+          "word": "6A",
+          "guess": "ADORN"
+        },
+        {
+          "word": "5D",
+          "guess": "TRACKS"
+        },
+        {
+          "word": "7A",
+          "guess": "HOURS"
+        },
+        {
+          "word": "3D",
+          "guess": "ARCHIVE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "VIDAS"
+        },
+        {
+          "word": "7A",
+          "guess": "HOURS"
+        },
+        {
+          "word": "4A",
+          "guess": "KORATALA"
+        },
+        {
+          "word": "5D",
+          "guess": "TRACKS"
+        },
+        {
+          "word": "1D",
+          "guess": "FINDS"
+        },
+        {
+          "word": "2A",
+          "guess": "WHITE"
+        },
+        {
+          "word": "2D",
+          "guess": "WARDEN"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "WARDEN"
+        },
+        {
+          "word": "5D",
+          "guess": "TRACKS"
+        },
+        {
+          "word": "3D",
+          "guess": "DATASET"
+        },
+        {
+          "word": "4A",
+          "guess": "DIRECTOR"
+        },
+        {
+          "word": "6A",
+          "guess": "ADORN"
+        },
+        {
+          "word": "1D",
+          "guess": "FOUND"
+        },
+        {
+          "word": "7A",
+          "guess": "HOURS"
+        },
+        {
+          "word": "2A",
+          "guess": "WHITE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}
