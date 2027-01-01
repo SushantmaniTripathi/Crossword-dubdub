@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline-2",
+  "news_date": "2026-12-30",
+  "grid": [
+    "#######F#",
+    "#####B#A#",
+    "#####L#K#",
+    "####POSE#",
+    "###U#C###",
+    "TEAM#K#M#",
+    "E##E#E#U#",
+    "C#PRADESH",
+    "H##A###K#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "FAKE",
+      "clue": "Fabricated microphone session targeted by Saumya Tandon",
+      "topic": "entertainment",
+      "source": {
+        "title": "'Stop It': Dhurandhar Star Saumya Tandon Claps Back At Her 'Fake Podcast' Slamming Naseeruddin Shah",
+        "url": "https://www.ndtv.com/entertainment/stop-it-dhurandhar-star-saumya-tandon-claps-back-at-her-fake-podcast-slamming-naseeruddin-shah-12529258#publisher=newsstand",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "BLOCKED",
+      "clue": "Choked with white winter fluff for the cot journey",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Roads blocked by knee-deep snow, Jammu family carries mother and newborn home — on a cot",
+        "url": "https://indianexpress.com/article/india/doda-snowfall-family-carries-mother-newborn-cot-5-km-ambulance-11027270/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 4,
+      "col": 5,
+      "answer": "POSE",
+      "clue": "Present a challenge like the RBI's digital concerns",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Cyber threats, AI-driven attacks pose fresh risks to financial stability: RBI",
+        "url": "https://indianexpress.com/article/business/cyber-threats-ai-driven-attacks-pose-fresh-risks-to-financial-stability-rbi-11027317/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 5,
+      "col": 4,
+      "answer": "UMERA",
+      "clue": "Dar-e-Nijaat creator saluting cross-border audiences",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dar-e-Nijaat writer Umera Ahmed dedicates finale episode to Indians, Bangladeshis: ‘Mil kay jeetay hain’",
+        "url": "https://indianexpress.com/article/entertainment/television/dar-e-nijaat-writer-umera-ahmed-dedicates-finale-episode-to-indians-bangladeshis-mil-kay-jeetay-hain-11026448/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "TEAM",
+      "clue": "Group of eleven faltering before the knockout stage",
+      "topic": "sports",
+      "source": {
+        "title": "Tamil Nadu fails to seize its moment after yet another group-stage exit in the Hazare Trophy",
+        "url": "https://www.thehindu.com/sport/cricket/tamil-nadu-fails-to-seize-its-moment-after-yet-another-group-stage-exit-in-the-hazare-trophy/article71872957.ece",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 6,
+      "col": 1,
+      "answer": "TECH",
+      "clue": "Digital sector fueled largely by GCC expansion",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘GCCs drive one-third of tech jobs as India’s workforce grows 4.3%’",
+        "url": "https://www.thehindu.com/business/Industry/gccs-drive-one-third-of-tech-jobs-as-indias-workforce-grows-43/article71872644.ece",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 8,
+      "answer": "MUSK",
+      "clue": "X chief heading to Washington for congressional grilling",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation",
+        "url": "https://indianexpress.com/article/technology/tech-news-technology/musk-altman-among-ai-bosses-to-face-us-congress-as-democrats-seek-regulation-11026439/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "answer": "PRADESH",
+      "clue": "State housing the newly revamped Renigunta Junction",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Railways upgrades Renigunta Junction in Andhra Pradesh to ease congestion on Chennai-Mumbai, Kerala-Delhi routes",
+        "url": "https://indianexpress.com/article/india/renigunta-junction-yard-remodelling-andhra-pradesh-11026458/",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "TEAM"
+        },
+        {
+          "word": "5D",
+          "guess": "TECH"
+        },
+        {
+          "word": "4D",
+          "guess": "UMERA"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "ELON"
+        },
+        {
+          "word": "1D",
+          "guess": "FAKE"
+        },
+        {
+          "word": "3A",
+          "guess": "FACE"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "FAKE"
+        },
+        {
+          "word": "4D",
+          "guess": "UMERA"
+        },
+        {
+          "word": "5A",
+          "guess": "TEAM"
+        },
+        {
+          "word": "5D",
+          "guess": "TECH"
+        },
+        {
+          "word": "3A",
+          "guess": "POSE"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "ELON"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "POSE"
+        },
+        {
+          "word": "2D",
+          "guess": "BLOCKED"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "TECH"
+        },
+        {
+          "word": "6D",
+          "guess": "ELON"
+        },
+        {
+          "word": "1D",
+          "guess": "FAKE"
+        },
+        {
+          "word": "5A",
+          "guess": "TEAM"
+        },
+        {
+          "word": "4D",
+          "guess": "UMERA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}
